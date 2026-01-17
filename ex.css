@@ -1,0 +1,45 @@
+body{
+    background-color: #333;
+    color: white;
+
+    margin: 10px;
+    padding: 10px;
+    min-width: 450px;
+ 
+}
+input{
+    padding: 10px;
+    margin: 10px;
+    width: 100%;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+button{
+    padding: 10px;
+    margin-left: 10px;
+font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    background-color: #555;
+    color: white;
+    cursor: pointer;
+}
+ul{
+    list-style: square;
+    padding-left: 11px;
+    font-size: 18px;
+}
+li{
+    
+    margin: 3px;
+    padding: 0px;
+} 
+
+a{
+    text-decoration: none;
+    color: whitesmoke;
+}
+a:hover{
+    
+    text-decoration: solid underline;
+}

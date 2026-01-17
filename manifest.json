@@ -1,0 +1,22 @@
+{
+    "manifest_version": 3 ,
+    "version":"1.0" ,
+     "description": "Imp link Tracker" ,
+    "name": "Imp link Tracker" ,
+    "action":
+    {
+        "default_popup": "extension.html" ,
+        "default_icon": "task.png"
+            
+        },
+    "permissions": [
+        "activeTab",
+        "tabs"
+    ]
+}
+
+
+
+
+
+
